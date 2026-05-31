@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Arcade Duet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Arcade Duet</h1>
+
+  <div id="menu">
+    <button onclick="showGame('tic')">Tic Tac Toe</button>
+    <button onclick="showGame('pong')">Pong</button>
+    <button onclick="toggleTheme()">Change Theme</button>
+  </div>
+
+  <section id="tic" class="game hidden">
+    <h2>Tic Tac Toe</h2>
+    <button onclick="setTicMode('pvp')">Player vs Player</button>
+    <button onclick="setTicMode('ai')">Player vs AI</button>
+    <p id="ticStatus">Choose mode</p>
+    <div id="board"></div>
+    <button onclick="resetTic()">Restart</button>
+    <button onclick="backMenu()">Back</button>
+  </section>
+
+  <section id="pong" class="game hidden">
+    <h2>Pong</h2>
+    <button onclick="setPongMode('pvp')">Player vs Player</button>
+    <button onclick="setPongMode('ai')">Player vs AI</button>
+    <p id="pongStatus">Use W/S and Arrow Up/Down</p>
+    <canvas id="pongCanvas" width="700" height="400"></canvas>
+    <br>
+    <button onclick="startPong()">Start / Restart</button>
+    <button onclick="backMenu()">Back</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
